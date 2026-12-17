@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedal Player – Foot Pedal Transcription Player for Windows | Opens FTR .trm and Liberty .dcr</title>
+<meta name="description" content="Transcription foot pedal software for Windows. Open FTR .trm and Liberty .dcr recordings, clean up audio and type in Word. Try free for 14 days. $19 once.">
+<meta name="theme-color" content="#141a24">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pedal Player">
+<meta property="og:title" content="Pedal Player – Foot Pedal Transcription Player for Windows">
+<meta property="og:description" content="Open FTR .trm and Liberty .dcr files, control playback with your pedal and type in Word. $19 once for up to 3 PCs.">
+<link rel="canonical" href="https://pedalplayer.github.io/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:url" content="https://pedalplayer.github.io/">
+<meta property="og:image" content="https://pedalplayer.github.io/screenshot.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141a24;--panel:#1b2330;--line:#333e4e;--gold:#e8a83a;--text:#f7f6f1;--soft:#bec8d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.125rem/1.55 "Atkinson Hyperlegible",Arial,sans-serif}
+.wrap{width:min(1160px,90%);margin:auto}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(3rem,5vw,4.1rem);line-height:1.04;letter-spacing:-.05em}
+h2{font-size:clamp(2rem,3.5vw,3rem)}
+h3{font-size:1.35rem;letter-spacing:-.02em}
+p{color:var(--soft)}
+a{color:var(--gold);text-underline-offset:.22em}
+a:hover{color:white}
+:focus-visible{outline:3px solid #ffcd70;outline-offset:5px}
+.skip{position:absolute;top:-6rem;left:1rem;background:var(--bg);padding:1rem;z-index:2}
+.skip:focus{top:1rem}
+svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.row,.brand,.btn,.actions,.label,.formats,.formats li{display:flex;align-items:center;gap:.65rem}
+.row{justify-content:space-between}
+.brand,.btn,nav a{text-decoration:none;color:inherit}
+.brand{font-weight:bold;font-size:1.5rem;letter-spacing:-.04em}
+.logo{color:var(--gold);width:1.4em;height:1.4em;stroke-width:2.7}
+.mark{width:1.6em;height:1.6em;stroke:none}
+header{border-bottom:1px solid var(--line)}
+header .wrap{min-height:84px}
+nav{display:flex;gap:2rem;color:var(--soft);font-size:1.05rem}
+nav a:hover,summary:hover,h1 span,.label,article svg,td:first-of-type{color:var(--gold)}
+.btn{justify-content:center;border:1px solid #657182;padding:.8rem 1.4rem;border-radius:9px;font-weight:bold;line-height:1.4}
+.btn:hover{border-color:var(--gold);background:#ffffff08}
+.primary,.primary:hover{background:var(--gold);border-color:transparent;color:#141a24}
+.primary:hover{background:#ffc364}
+header .btn{padding:.55rem 1rem;font-size:1rem}
+section{padding:clamp(4rem,7vw,6.5rem) 0}
+.band{background:#111721;border-block:1px solid #2a3443}
+.hero{overflow:hidden;background:radial-gradient(ellipse 45% 75% at 76% 48%,#283344,transparent)}
+.intro{display:grid;grid-template-columns:46fr 50fr;gap:4%;align-items:center;padding:clamp(5rem,8.4vw,8rem) 0}
+.label{font-size:.83rem;letter-spacing:.14em;font-weight:bold;text-transform:uppercase;margin-bottom:1.15rem}
+.label svg{width:18px;height:18px;fill:currentColor;stroke:none}
+.lead{font-size:clamp(1.16rem,1.55vw,1.35rem);max-width:44ch;margin:1.35rem 0 2rem}
+.actions{flex-wrap:wrap;gap:.85rem}
+.note{font-size:1rem;margin-top:1rem}
+.smartscreen-note{font-size:.9rem;margin-top:1rem}
+figure{position:relative;min-width:0;container-type:inline-size}
+figure:before{content:"";position:absolute;pointer-events:none;inset:-20% -18%;background:radial-gradient(#98abc950 1px,transparent 1px) 0 0/17px 17px;mask-image:radial-gradient(ellipse,#000 35%,transparent 75%)}
+figure img{height:auto}
+figure img,.player{display:block;position:relative;width:100%;border:1px solid #495668;border-radius:2.6cqw;box-shadow:0 5cqw 10cqw #05091180,0 1cqw 2cqw #0003}
+[hidden]{display:none!important}
+.player{background:#202936;font:2.55cqw/1.4 "Atkinson Hyperlegible",Arial,sans-serif;overflow:hidden}
+.player .row{padding:2.3cqw 4cqw}
+.player .row>:not(svg){display:flex;gap:1.6cqw;align-items:center}
+.player .bar{background:#293342;border-bottom:1px solid #3a4657;padding:1.9cqw 3cqw}
+.bar svg{width:3.6cqw;height:3.6cqw}
+.bar span{color:#c5cdd7;word-spacing:2.6cqw;font:2.8cqw Arial}
+.player .file{padding-block:3.3cqw}
+.file strong{font-size:3.05cqw}
+.file span,.speed{padding:.9cqw 1.7cqw;border-radius:1.15cqw;border:1px solid #576374}
+.file span{color:#ffbf51;background:#372f23;border-color:#88632c}
+.track{margin:0 4cqw;background:repeating-linear-gradient(90deg,#32405155 0 1px,transparent 1px 20%),#101722;border:1px solid #364457;border-radius:1.3cqw;overflow:hidden}
+.track .row{font:2.1cqw monospace;color:#bdc8d7;padding:1.6cqw}
+.track svg{display:block;width:100%;height:19cqw;stroke:none}
+.player .controls{padding-block:3.8cqw}
+.controls b{color:var(--gold);font:3cqw monospace}
+.controls small{color:#b6c0cf;font-size:2.4cqw}
+.controls svg{width:23cqw;height:8cqw;fill:currentColor;stroke:none}
+.player .status{color:#ccd5df;font-size:2.35cqw;border-top:1px solid #364353;background:#1a222e}
+.status i{width:1.45cqw;height:1.45cqw;background:#70d6aa;border-radius:50%;box-shadow:0 0 1.6cqw #70d6aa55}
+.center{text-align:center}
+#formats{padding:3.6rem 0 4rem}
+#formats h2{font-size:clamp(1.7rem,2.55vw,2.25rem)}
+.formats{justify-content:center;list-style:none;flex-wrap:wrap;padding:0;margin-top:2rem}
+.formats li{padding:.5rem .86rem;border:1px solid var(--line);background:var(--panel);border-radius:8px;font-size:1rem;color:#d3dae5}
+.formats .court{border-color:#745831;color:var(--gold);background:#272521;font-size:1.12rem}
+.court b{color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;padding:0;margin-top:2.75rem;list-style:none}
+article,.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(1.4rem,2.4vw,2.2rem)}
+article svg{width:32px;height:32px;margin-bottom:1rem}
+h3+p,.center p{margin-top:.75rem}
+table{width:100%;max-width:900px;margin:2.5rem auto 0;border-spacing:0;text-align:left;table-layout:fixed;overflow-wrap:anywhere}
+td,th{padding:1.15rem;border-bottom:1px solid var(--line)}
+td{color:var(--soft)}
+tr>:nth-child(2){background:#e8a83a0c;color:var(--gold);font-weight:bold}
+.steps{counter-reset:step}
+.steps li:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:3rem;aspect-ratio:1;margin:0 auto 1.25rem;border-radius:50%;background:var(--gold);color:var(--bg);font-weight:bold}
+.box,.faq{display:grid;grid-template-columns:2fr 3fr;gap:3rem}
+.box{max-width:960px;margin:auto;border-color:#806439;padding:clamp(1.6rem,4vw,4rem);align-items:center}
+.price{font-size:4.4rem;color:var(--text);font-weight:bold;line-height:1.2;letter-spacing:-.06em}
+.price span{font-size:1.3rem;letter-spacing:0}
+.box .btn{margin-top:1.5rem}
+.box ul{list-style:none;padding:0}
+.box li{position:relative;padding-left:1.8rem;margin:.65rem 0}
+.box li:before{content:"✓";position:absolute;left:0;color:var(--gold)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-weight:bold;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1}
+details[open] summary:after{content:"−"}
+details p{padding:0 1rem 1.4rem 0}
+footer{padding:3rem 0;font-size:1rem;overflow-wrap:anywhere}
+footer .row{flex-wrap:wrap;gap:1.5rem;margin-bottom:2rem}
+footer p+p{margin-top:.75rem}
+@media(max-width:960px){
+ .intro{grid-template-columns:1fr;gap:3.5rem;max-width:640px;padding:4rem 0;text-align:center}
+ .intro .label,.actions{justify-content:center}
+ .lead{margin-inline:auto}
+ .grid:not(.steps){grid-template-columns:repeat(2,1fr)}
+ nav{gap:1rem}
+ .box,.faq{grid-template-columns:1fr;gap:1.6rem;max-width:650px}
+}
+@media(max-width:740px){
+ header .wrap{flex-wrap:wrap;padding:1rem 0;gap:1rem}
+ nav{order:3;width:100%;justify-content:space-between;font-size:1rem}
+ .brand{font-size:1.25rem}
+ header .btn{padding:.5rem .75rem}
+ h1{font-size:clamp(2.1rem,10.4vw,3.3rem)}
+ .grid,.grid:not(.steps){grid-template-columns:1fr}
+ .steps{gap:2.5rem}
+ .formats{gap:.5rem}
+ .formats li{padding:.45rem .65rem}
+ td,th{padding:.85rem .35rem;font-size:clamp(.85rem,3.9vw,.95rem)}
+ th:last-child{width:38%}
+ .box .center{text-align:left}
+ .box h2{font-size:2rem}
+}
+@media(max-width:475px){
+ .label{font-size:.75rem;letter-spacing:.1em}
+ .actions .btn{width:100%}
+ .intro{padding:3.25rem 0;gap:2.5rem}
+ .formats .court{font-size:1rem;gap:.4rem}
+ .note{font-size:.93rem}
+}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which pedals work?", "acceptedAnswer": {"@type": "Answer", "text": "Works with Infinity and VEC USB pedals right out of the box. Most other USB transcription pedals (Olympus, Philips and others) work after a quick one-time setup in Pedal Player. Try yours free for 14 days before you buy."}},
+{"@type": "Question", "name": "Does it work with Microsoft Word?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your pedal and hotkeys work while you type in Word. You can also insert timestamps at your cursor."}},
+{"@type": "Question", "name": "Can I open FTR and Liberty files?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open a .trm file without FTR Player and play a Liberty .dcr file directly in Pedal Player."}},
+{"@type": "Question", "name": "What happens after the trial?", "acceptedAnswer": {"@type": "Answer", "text": "All features are unlocked for 14 days. After that, the free version keeps your pedal, common formats, speed control, markers and cleanup tools working."}},
+{"@type": "Question", "name": "Can I move my license to a new PC?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Pedal Player, go to Settings → License → Deactivate this PC, then enter your key on the new PC. You can also remove PCs from the license portal. One license covers up to 3 PCs at a time."}},
+{"@type": "Question", "name": "Is my audio uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your recordings stay on your PC. Pedal Player runs locally with no account, uploads or tracking."}},
+{"@type": "Question", "name": "What do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 10 or 11 (64-bit). About a 180 MB download. A USB foot pedal is optional: keyboard hotkeys work too."}},
+{"@type": "Question", "name": "Does it work on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Pedal Player is available for Windows only for now."}},
+{"@type": "Question", "name": "Can I get a refund?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Email support within 30 days of purchase to request a refund."}}]}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+ <symbol id="brand" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#102839"/><path fill="#77d5ca" d="M8 27q0-4 4-4h4v26h-4q-4 0-4-4zM48 23h4q4 0 4 4v18q0 4-4 4h-4z"/><rect x="20" y="13" width="24" height="36" rx="5" fill="#ffbf59"/><path d="M27 23v16l12-8z" fill="#102839"/></symbol>
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2 13v6m5-11v16m5-21v26m5-19v12m5-16v20m5-15v10m4-7v4"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 14v2m3-4v6m3-5v4m3-3v2"/></symbol>
+ <symbol id="mix" viewBox="0 0 24 24"><path d="M4 3v4m0 4v10M12 3v10m0 4v4M20 3v6m0 4v8"/><circle cx="4" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="20" cy="11" r="2"/></symbol>
+ <symbol id="clean" viewBox="0 0 24 24"><path d="M10 4Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4ZM19 2v6m-3-3h6"/></symbol>
+</svg>
+<header>
+ <div class="wrap row">
+  <a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#brand"/></svg>Pedal Player</a>
+  <nav aria-label="Main"><a href="#formats">Formats</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <a class="btn" href="https://github.com/PedalPlayer/pedal-player-releases/releases/latest/download/PedalPlayer-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download</a>
+ </div>
+</header>
+<main id="main">
+ <div class="hero">
+  <div class="wrap intro">
+   <div>
+    <div class="label"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M0 0h9v9H0zm11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Transcription for Windows</div>
+    <h1>Control playback.<br><span>Keep typing.</span></h1>
+    <p class="lead">Play court recordings and dictation with a USB foot pedal while you type in Microsoft Word.</p>
+    <div class="actions">
+     <a class="btn primary" href="https://github.com/PedalPlayer/pedal-player-releases/releases/latest/download/PedalPlayer-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download free trial</a>
+     <a class="btn" href="https://buy.polar.sh/polar_cl_OUSOEKJlLq8l57ef2C9DZ1Qmm8t73j3Als0MH1y5L64">Buy for $19</a>
+    </div>
+    <p class="smartscreen-note">New apps can trigger a Windows warning. If you see 'Windows protected your PC', click More info → Run anyway.</p>
+    <p class="note">14 days fully unlocked. $19 once. No subscription.</p>
+   </div>
+   <figure>
+    <!-- A local screenshot replaces this illustration only after it loads. -->
+    <img hidden src="screenshot.png" width="1180" height="720" fetchpriority="high" alt="Pedal Player for Windows with a sample deposition open, showing the waveform, playback controls and markers with notes">
+    <div class="player" role="img" aria-label="Illustration of Pedal Player with a four-channel deposition, a marked waveform and a connected foot pedal">
+     <div class="row bar"><strong><svg class="mark"><use href="#brand"/></svg>Pedal Player</strong><span>− □ ×</span></div>
+     <div class="row file"><strong><svg><use href="#doc"/></svg>Deposition.trm</strong><span><svg><use href="#clean"/></svg>Clean up audio</span></div>
+     <div class="track">
+      <div class="row"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span><span>30:00</span></div>
+      <svg viewBox="0 0 500 104" preserveAspectRatio="none">
+       <defs><linearGradient id="progress"><stop offset="42%" stop-color="#efb14b"/><stop offset="42%" stop-color="#8195af"/></linearGradient></defs>
+       <path id="wave" style="stroke:url(#progress);stroke-width:1.6"/>
+       <path fill="#e8a83a" d="M82 0h10v14l-5-3-5 3zM350 0h10v14l-5-3-5 3z"/>
+       <path fill="#fff" d="M209 0h2v104h-2zM204 0h12l-6 8z"/>
+      </svg>
+     </div>
+     <div class="row controls">
+      <b>12:36<small>/ 30:00</small></b>
+      <svg viewBox="0 0 130 46"><path d="M0 23l12-9v18zm12 0 12-9v18zm118 0-12-9v18zm-12 0-12-9v18z"/><circle cx="65" cy="23" r="23" fill="#e8a83a"/><path fill="#141a24" d="M59 13v20l16-10z"/></svg>
+      <span class="speed">1.0× ⌄</span>
+     </div>
+     <div class="row status"><span><i></i>Pedal connected</span><span><svg><use href="#mix"/></svg>4 channels</span></div>
+    </div>
+   </figure>
+  </div>
+ </div>
+ <section class="band center" id="formats">
+  <div class="wrap">
+   <h2>Opens the files courts actually use</h2>
+   <ul class="formats">
+    <li class="court"><svg aria-hidden="true"><use href="#doc"/></svg><b>FTR</b> .trm</li>
+    <li class="court"><svg aria-hidden="true"><use href="#doc"/></svg><b>Liberty</b> .dcr</li>
+    <li>DSS</li><li>WMA</li><li>AVI</li><li>MP3</li><li>WAV</li><li>M4A</li><li>MP4</li><li>+ more</li>
+   </ul>
+  </div>
+ </section>
+ <section class="wrap" id="features">
+  <div class="center">
+   <h2>Made for hours of transcription</h2>
+   <p>For court transcriptionists, electronic court reporters, legal and medical typists, and freelancers.</p>
+  </div>
+  <div class="grid">
+   <article>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15h8"/></svg>
+    <h3>Stay in Word</h3><p>Your pedal and hotkeys control playback while you type in Word. Insert timestamps right at your cursor.</p><p>Infinity and VEC pedals work out of the box. Most other USB pedals work after a quick one-time setup.</p>
+   </article>
+   <article>
+    <svg aria-hidden="true"><use href="#mix"/></svg>
+    <h3>Listen to one mic</h3><p>When voices overlap, use the mic mixer to listen to one microphone or mute a noisy channel.</p>
+   </article>
+   <article>
+    <svg aria-hidden="true"><use href="#clean"/></svg>
+    <h3>Clean up difficult audio</h3><p>Click “Clean up audio” to remove electrical hum and background noise, bring out speech and even out loud and quiet voices.</p>
+   </article>
+   <article>
+    <svg aria-hidden="true"><use href="#logo"/></svg>
+    <h3>Replay a tricky phrase</h3><p>Click or drag on the waveform, mark a spot or set two points to repeat the audio between them in an A–B loop.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18a10 10 0 1 1 18 0H3zm9-4 5-6M5 12h1m6-7v1m6 6h1"/><circle cx="12" cy="14" r="1"/></svg>
+    <h3>Set your own pace</h3><p>Slow down a fast speaker or speed through a pause. Voices keep their natural pitch as playback speed changes.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></svg>
+    <h3>Keep recordings private</h3><p>Pedal Player runs entirely on your PC. No account, uploads or tracking. Updates are automatic.</p>
+   </article>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="center"><h2 id="compare">How Pedal Player compares</h2><p>Looking for an Express Scribe alternative? Compare the cost and features of transcription foot pedal software.</p></div>
+   <table aria-labelledby="compare">
+    <thead><tr><th scope="col">Feature</th><th scope="col">Pedal Player</th><th scope="col">Typical transcription player</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Price</th><td>$19 once</td><td>$70+</td></tr>
+     <tr><th scope="row">PCs per license</th><td>Up to 3</td><td>1</td></tr>
+     <tr><th scope="row">Court formats</th><td>FTR and Liberty</td><td>Varies by player</td></tr>
+     <tr><th scope="row">Audio cleanup</th><td>One click</td><td>Varies by player</td></tr>
+     <tr><th scope="row">Subscription</th><td>Never</td><td>Varies by plan</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </section>
+ <section class="wrap center">
+  <h2>How it works</h2>
+  <ol class="grid steps">
+   <li><h3>Download and install</h3><p>Get the <a href="https://github.com/PedalPlayer/pedal-player-releases/releases/latest">latest Windows release</a> and run the installer.</p></li>
+   <li><h3>Plug in your pedal</h3><p>Connect your USB transcription foot pedal to your PC.</p></li>
+   <li><h3>Open a recording and type</h3><p>Open your file in Pedal Player, switch to Word and control playback with your foot.</p></li>
+  </ol>
+ </section>
+ <section class="band" id="pricing">
+  <div class="wrap box">
+   <div class="center">
+    <h2>Pedal Player</h2>
+    <p class="price">$19 <span>once</span></p>
+    <p>No subscription.</p>
+    <a class="btn primary" href="https://buy.polar.sh/polar_cl_OUSOEKJlLq8l57ef2C9DZ1Qmm8t73j3Als0MH1y5L64">Buy for $19</a>
+    <p class="note">Refunds within 30 days.</p>
+   </div>
+   <div>
+    <h3>Everything included</h3>
+    <ul>
+     <li>One license for up to 3 Windows PCs</li>
+     <li>USB pedals, hotkeys and timestamps in Word</li>
+     <li>All supported formats, including FTR and Liberty</li>
+     <li>Mic mixer and one-click audio cleanup</li>
+     <li>Waveform, markers, A–B loop and speed control</li>
+     <li>Automatic updates, with every future update included</li>
+    </ul>
+    <p class="note">Windows 10 or 11 (64-bit). About a 180 MB download. A USB foot pedal is optional: keyboard hotkeys work too.</p>
+    <p class="note"><a href="https://github.com/PedalPlayer/pedal-player-releases/releases/latest/download/PedalPlayer-Setup.exe">Try everything free for 14 days</a>. A free version keeps working after the trial.</p>
+   </div>
+  </div>
+ </section>
+ <section class="wrap faq" id="faq">
+  <div><h2>Frequently asked questions</h2><p class="note">Still have a question? <a href="mailto:pedalplayer.support@gmail.com">Email support</a></p></div>
+  <div>
+   <details><summary>Which pedals work?</summary><p>Works with Infinity and VEC USB pedals right out of the box. Most other USB transcription pedals (Olympus, Philips and others) work after a quick one-time setup in Pedal Player. Try yours free for 14 days before you buy.</p></details>
+   <details><summary>Does it work with Microsoft Word?</summary><p>Yes. Your pedal and hotkeys work while you type in Word. You can also insert timestamps at your cursor.</p></details>
+   <details><summary>Can I open FTR and Liberty files?</summary><p>Yes. You can open a .trm file without FTR Player and play a Liberty .dcr file directly in Pedal Player.</p></details>
+   <details><summary>What happens after the trial?</summary><p>All features are unlocked for 14 days. After that, the free version keeps your pedal, common formats, speed control, markers and cleanup tools working.</p></details>
+   <details><summary>Can I move my license to a new PC?</summary><p>Yes. In Pedal Player, go to Settings → License → Deactivate this PC, then enter your key on the new PC. You can also remove PCs from the <a href="https://polar.sh/pedal-player/portal">license portal</a>. One license covers up to 3 PCs at a time.</p></details>
+   <details><summary>Is my audio uploaded anywhere?</summary><p>No. Your recordings stay on your PC. Pedal Player runs locally with no account, uploads or tracking.</p></details>
+   <details><summary>What do I need?</summary><p>Windows 10 or 11 (64-bit). About a 180 MB download. A USB foot pedal is optional: keyboard hotkeys work too.</p></details>
+   <details><summary>Does it work on Mac?</summary><p>Pedal Player is available for Windows only for now.</p></details>
+   <details><summary>Can I get a refund?</summary><p>Yes. <a href="mailto:pedalplayer.support@gmail.com">Email support</a> within 30 days of purchase to request a refund.</p></details>
+  </div>
+ </section>
+</main>
+<footer class="band">
+ <div class="wrap">
+  <div class="row">
+   <a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#brand"/></svg>Pedal Player</a>
+   <a href="https://polar.sh/pedal-player/portal">Manage my license / my PCs</a>
+   <a href="mailto:pedalplayer.support@gmail.com">pedalplayer.support@gmail.com</a>
+  </div>
+  <p>Pedal Player is not affiliated with FTR, Liberty, Olympus, Philips, Infinity, VEC, NCH Software (Express Scribe) or Microsoft. Their names are used only to describe compatibility.</p>
+  <p>© 2026 Isaiah Wood</p>
+ </div>
+</footer>
+<script>
+const shot = document.querySelector('figure img');
+function showScreenshot() {
+  shot.nextElementSibling.hidden = true;
+  shot.hidden = false;
+}
+if (shot.naturalWidth) showScreenshot();
+else shot.addEventListener('load', showScreenshot, {once:true});
+
+// Draw a decorative waveform for the placeholder.
+let bars = '';
+for (let x = 1; x < 500; x += 2.5) {
+  const volume = Math.abs(Math.sin(x*.045) * Math.cos(x*.013));
+  const h = 2 + (10 + 33*volume) * (.2 + .8*Math.abs(Math.sin(x*53)));
+  bars += 'M'+x+' '+(52-h)+'v'+2*h;
+}
+document.getElementById('wave').setAttribute('d', bars);
+</script>
+</body>
+</html>
