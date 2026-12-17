@@ -85,6 +85,9 @@ figure img,.player{display:block;position:relative;width:100%;border:1px solid #
 .controls svg{width:23cqw;height:8cqw;fill:currentColor;stroke:none}
 .player .status{color:#ccd5df;font-size:2.35cqw;border-top:1px solid #364353;background:#1a222e}
 .status i{width:1.45cqw;height:1.45cqw;background:#70d6aa;border-radius:50%;box-shadow:0 0 1.6cqw #70d6aa55}
+.demo{padding:clamp(3rem,6vw,5rem) 0 0}
+.demo video{display:block;width:100%;height:auto;max-width:960px;aspect-ratio:16/9;margin:2rem auto 0;background:#0c1620;border:1px solid #495668;border-radius:16px;box-shadow:0 30px 60px #05091180}
+.demo .note{margin-top:.9rem}
 .center{text-align:center}
 #formats{padding:3.6rem 0 4rem}
 #formats h2{font-size:clamp(1.7rem,2.55vw,2.25rem)}
@@ -218,6 +221,16 @@ footer p+p{margin-top:.75rem}
    </figure>
   </div>
  </div>
+ <section class="demo center" id="demo" aria-labelledby="demoTitle">
+  <div class="wrap">
+   <h2 id="demoTitle">See it in 45 seconds</h2>
+   <video controls muted playsinline preload="metadata" poster="demo-poster.jpg" width="1280" height="720">
+    <source src="demo.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="demo.mp4">Download the demo</a>.
+   </video>
+   <p class="note">Sample recording with AI voices. No real case.</p>
+  </div>
+ </section>
  <section class="band center" id="formats">
   <div class="wrap">
    <h2>Opens the files courts actually use</h2>
