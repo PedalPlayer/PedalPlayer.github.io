@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to play a Liberty .dcr court recording</title>
+<meta name="description" content="Open a Liberty .dcr court recording on Windows, use a foot pedal while typing and learn what to do if the recording is encrypted.">
+<meta name="theme-color" content="#141a24">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pedal Player">
+<meta property="og:title" content="How to play a Liberty .dcr court recording">
+<meta property="og:description" content="Open a Liberty .dcr court recording on Windows, use a foot pedal while typing and learn what to do if the recording is encrypted.">
+<link rel="canonical" href="https://pedalplayer.github.io/play-dcr-files.html">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:url" content="https://pedalplayer.github.io/play-dcr-files.html">
+<meta property="og:image" content="https://pedalplayer.github.io/screenshot.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141a24;--panel:#1b2330;--line:#333e4e;--gold:#e8a83a;--text:#f7f6f1;--soft:#bec8d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.125rem/1.55 "Atkinson Hyperlegible",Arial,sans-serif}
+.wrap{width:min(1160px,90%);margin:auto}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(3rem,5vw,4.1rem);line-height:1.04;letter-spacing:-.05em}
+h2{font-size:clamp(2rem,3.5vw,3rem)}
+h3{font-size:1.35rem;letter-spacing:-.02em}
+p{color:var(--soft)}
+a{color:var(--gold);text-underline-offset:.22em}
+a:hover{color:white}
+:focus-visible{outline:3px solid #ffcd70;outline-offset:5px}
+.skip{position:absolute;top:-6rem;left:1rem;background:var(--bg);padding:1rem;z-index:2}
+.skip:focus{top:1rem}
+svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.row,.brand,.btn,.actions,.label,.formats,.formats li{display:flex;align-items:center;gap:.65rem}
+.row{justify-content:space-between}
+.brand,.btn,nav a{text-decoration:none;color:inherit}
+.brand{font-weight:bold;font-size:1.5rem;letter-spacing:-.04em}
+.logo{color:var(--gold);width:1.4em;height:1.4em;stroke-width:2.7}
+.mark{width:1.6em;height:1.6em;stroke:none}
+header{border-bottom:1px solid var(--line)}
+header .wrap{min-height:84px}
+nav{display:flex;gap:2rem;color:var(--soft);font-size:1.05rem}
+nav a:hover,summary:hover,h1 span,.label,article svg,td:first-of-type{color:var(--gold)}
+.btn{justify-content:center;border:1px solid #657182;padding:.8rem 1.4rem;border-radius:9px;font-weight:bold;line-height:1.4}
+.btn:hover{border-color:var(--gold);background:#ffffff08}
+.primary,.primary:hover{background:var(--gold);border-color:transparent;color:#141a24}
+.primary:hover{background:#ffc364}
+header .btn{padding:.55rem 1rem;font-size:1rem}
+section{padding:clamp(4rem,7vw,6.5rem) 0}
+.band{background:#111721;border-block:1px solid #2a3443}
+.hero{overflow:hidden;background:radial-gradient(ellipse 45% 75% at 76% 48%,#283344,transparent)}
+.intro{display:grid;grid-template-columns:46fr 50fr;gap:4%;align-items:center;padding:clamp(5rem,8.4vw,8rem) 0}
+.label{font-size:.83rem;letter-spacing:.14em;font-weight:bold;text-transform:uppercase;margin-bottom:1.15rem}
+.label svg{width:18px;height:18px;fill:currentColor;stroke:none}
+.lead{font-size:clamp(1.16rem,1.55vw,1.35rem);max-width:44ch;margin:1.35rem 0 2rem}
+.actions{flex-wrap:wrap;gap:.85rem}
+.note{font-size:1rem;margin-top:1rem}
+.smartscreen-note{font-size:.9rem;margin-top:1rem}
+figure{position:relative;min-width:0;container-type:inline-size}
+figure:before{content:"";position:absolute;pointer-events:none;inset:-20% -18%;background:radial-gradient(#98abc950 1px,transparent 1px) 0 0/17px 17px;mask-image:radial-gradient(ellipse,#000 35%,transparent 75%)}
+figure img{height:auto}
+figure img,.player{display:block;position:relative;width:100%;border:1px solid #495668;border-radius:2.6cqw;box-shadow:0 5cqw 10cqw #05091180,0 1cqw 2cqw #0003}
+[hidden]{display:none!important}
+.player{background:#202936;font:2.55cqw/1.4 "Atkinson Hyperlegible",Arial,sans-serif;overflow:hidden}
+.player .row{padding:2.3cqw 4cqw}
+.player .row>:not(svg){display:flex;gap:1.6cqw;align-items:center}
+.player .bar{background:#293342;border-bottom:1px solid #3a4657;padding:1.9cqw 3cqw}
+.bar svg{width:3.6cqw;height:3.6cqw}
+.bar span{color:#c5cdd7;word-spacing:2.6cqw;font:2.8cqw Arial}
+.player .file{padding-block:3.3cqw}
+.file strong{font-size:3.05cqw}
+.file span,.speed{padding:.9cqw 1.7cqw;border-radius:1.15cqw;border:1px solid #576374}
+.file span{color:#ffbf51;background:#372f23;border-color:#88632c}
+.track{margin:0 4cqw;background:repeating-linear-gradient(90deg,#32405155 0 1px,transparent 1px 20%),#101722;border:1px solid #364457;border-radius:1.3cqw;overflow:hidden}
+.track .row{font:2.1cqw monospace;color:#bdc8d7;padding:1.6cqw}
+.track svg{display:block;width:100%;height:19cqw;stroke:none}
+.player .controls{padding-block:3.8cqw}
+.controls b{color:var(--gold);font:3cqw monospace}
+.controls small{color:#b6c0cf;font-size:2.4cqw}
+.controls svg{width:23cqw;height:8cqw;fill:currentColor;stroke:none}
+.player .status{color:#ccd5df;font-size:2.35cqw;border-top:1px solid #364353;background:#1a222e}
+.status i{width:1.45cqw;height:1.45cqw;background:#70d6aa;border-radius:50%;box-shadow:0 0 1.6cqw #70d6aa55}
+.center{text-align:center}
+#formats{padding:3.6rem 0 4rem}
+#formats h2{font-size:clamp(1.7rem,2.55vw,2.25rem)}
+.formats{justify-content:center;list-style:none;flex-wrap:wrap;padding:0;margin-top:2rem}
+.formats li{padding:.5rem .86rem;border:1px solid var(--line);background:var(--panel);border-radius:8px;font-size:1rem;color:#d3dae5}
+.formats .court{border-color:#745831;color:var(--gold);background:#272521;font-size:1.12rem}
+.court b{color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;padding:0;margin-top:2.75rem;list-style:none}
+article,.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(1.4rem,2.4vw,2.2rem)}
+article svg{width:32px;height:32px;margin-bottom:1rem}
+h3+p,.center p{margin-top:.75rem}
+table{width:100%;max-width:900px;margin:2.5rem auto 0;border-spacing:0;text-align:left;table-layout:fixed;overflow-wrap:anywhere}
+td,th{padding:1.15rem;border-bottom:1px solid var(--line)}
+td{color:var(--soft)}
+tr>:nth-child(2){background:#e8a83a0c;color:var(--gold);font-weight:bold}
+.steps{counter-reset:step}
+.steps li:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:3rem;aspect-ratio:1;margin:0 auto 1.25rem;border-radius:50%;background:var(--gold);color:var(--bg);font-weight:bold}
+.box,.faq{display:grid;grid-template-columns:2fr 3fr;gap:3rem}
+.box{max-width:960px;margin:auto;border-color:#806439;padding:clamp(1.6rem,4vw,4rem);align-items:center}
+.price{font-size:4.4rem;color:var(--text);font-weight:bold;line-height:1.2;letter-spacing:-.06em}
+.price span{font-size:1.3rem;letter-spacing:0}
+.box .btn{margin-top:1.5rem}
+.box ul{list-style:none;padding:0}
+.box li{position:relative;padding-left:1.8rem;margin:.65rem 0}
+.box li:before{content:"✓";position:absolute;left:0;color:var(--gold)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-weight:bold;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1}
+details[open] summary:after{content:"−"}
+details p{padding:0 1rem 1.4rem 0}
+footer{padding:3rem 0;font-size:1rem;overflow-wrap:anywhere}
+footer .row{flex-wrap:wrap;gap:1.5rem;margin-bottom:2rem}
+footer p+p{margin-top:.75rem}
+@media(max-width:960px){
+ .intro{grid-template-columns:1fr;gap:3.5rem;max-width:640px;padding:4rem 0;text-align:center}
+ .intro .label,.actions{justify-content:center}
+ .lead{margin-inline:auto}
+ .grid:not(.steps){grid-template-columns:repeat(2,1fr)}
+ nav{gap:1rem}
+ .box,.faq{grid-template-columns:1fr;gap:1.6rem;max-width:650px}
+}
+@media(max-width:740px){
+ header .wrap{flex-wrap:wrap;padding:1rem 0;gap:1rem}
+ nav{order:3;width:100%;justify-content:space-between;font-size:1rem}
+ .brand{font-size:1.25rem}
+ header .btn{padding:.5rem .75rem}
+ h1{font-size:clamp(2.1rem,10.4vw,3.3rem)}
+ .grid,.grid:not(.steps){grid-template-columns:1fr}
+ .steps{gap:2.5rem}
+ .formats{gap:.5rem}
+ .formats li{padding:.45rem .65rem}
+ td,th{padding:.85rem .35rem;font-size:clamp(.85rem,3.9vw,.95rem)}
+ th:last-child{width:38%}
+ .box .center{text-align:left}
+ .box h2{font-size:2rem}
+}
+@media(max-width:475px){
+ .label{font-size:.75rem;letter-spacing:.1em}
+ .actions .btn{width:100%}
+ .intro{padding:3.25rem 0;gap:2.5rem}
+ .formats .court{font-size:1rem;gap:.4rem}
+ .note{font-size:.93rem}
+}
+.guide{max-width:850px;overflow-wrap:anywhere}
+.guide .lead{max-width:64ch}
+.guide .steps{list-style:none;padding:0;margin-top:2.5rem}
+.guide li{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.25rem}
+.guide li+li{margin-top:2rem}
+.guide li:before{grid-row:1/3;align-self:start;margin:0}
+.guide li p{margin:0}
+@media(max-width:540px){.guide li{align-items:center;gap:.75rem}.guide li:before{width:2.35rem;grid-row:auto}.guide li p{grid-column:1/-1}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should I do if the Liberty recording is encrypted?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Encrypted Liberty recordings can only be opened in Liberty Court Player. If you have permission to export the recording, use Export there and choose WAV or MP4. In Pedal Player, choose Open and select the exported file. If you don’t have access, ask the court for an authorized copy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use the pedal with an exported file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The pedal works with WAV and MP4 files that Windows can play directly. Those files also work in the free version, along with speed controls, markers and audio cleanup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to my .dcr files when the trial ends?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can keep playing recordings you already opened during the trial. You’ll need the full version to open another Liberty .dcr file. If you’re working through several sessions, check which files you have opened before the trial ends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the court recording leave my PC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Pedal Player plays the recording on your computer. There are no uploads, accounts or tracking. If the court has instructions for storing recordings and exported copies, follow those instructions for both files."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+ <symbol id="brand" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#102839"/><path fill="#77d5ca" d="M8 27q0-4 4-4h4v26h-4q-4 0-4-4zM48 23h4q4 0 4 4v18q0 4-4 4h-4z"/><rect x="20" y="13" width="24" height="36" rx="5" fill="#ffbf59"/><path d="M27 23v16l12-8z" fill="#102839"/></symbol>
+ <symbol id="logo" viewBox="0 0 32 32"><path d="M2 13v6m5-11v16m5-21v26m5-19v12m5-16v20m5-15v10m4-7v4"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 14v2m3-4v6m3-5v4m3-3v2"/></symbol>
+ <symbol id="mix" viewBox="0 0 24 24"><path d="M4 3v4m0 4v10M12 3v10m0 4v4M20 3v6m0 4v8"/><circle cx="4" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="20" cy="11" r="2"/></symbol>
+ <symbol id="clean" viewBox="0 0 24 24"><path d="M10 4Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4ZM19 2v6m-3-3h6"/></symbol>
+</svg>
+<header>
+ <div class="wrap row">
+  <a class="brand" href="index.html"><svg class="mark" aria-hidden="true"><use href="#brand"/></svg>Pedal Player</a>
+  <nav aria-label="Main"><a href="index.html#formats">Formats</a><a href="index.html#features">Features</a><a href="index.html#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <a class="btn" href="https://github.com/PedalPlayer/pedal-player-releases/releases/latest/download/PedalPlayer-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download</a>
+ </div>
+</header>
+<main id="main">
+ <section class="hero">
+  <div class="wrap guide">
+   <h1>How to play a <span>Liberty .dcr</span> court recording</h1>
+   <p class="lead">Open an unencrypted Liberty .dcr court recording directly in Pedal Player on Windows. For an encrypted recording, open it in Liberty Court Player and export a WAV or MP4 copy to play in Pedal Player.</p>
+    <div class="actions">
+     <a class="btn primary" href="https://github.com/PedalPlayer/pedal-player-releases/releases/latest/download/PedalPlayer-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download free trial</a>
+     <a class="btn" href="https://buy.polar.sh/polar_cl_OUSOEKJlLq8l57ef2C9DZ1Qmm8t73j3Als0MH1y5L64">Buy for $19</a>
+    </div>
+   <p class="note">Try it free for 14 days; after that, opening these files needs the $19 license.</p>
+   <p class="note">Pay $19 once for up to 3 PCs. No subscription. All future updates are included and install automatically.</p>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap guide">
+   <h2>Getting started</h2>
+   <ol class="steps">
+    <li><h3>Download Pedal Player for Windows</h3><p>Choose Download free trial on this page. The installer is about 180 MB and runs on 64-bit Windows 10 or 11. Check the names of the files you received from the court. If there’s a morning recording and an afternoon recording, note which one contains the testimony you need first.</p></li>
+    <li><h3>Install the player</h3><p>Open PedalPlayer-Setup.exe from your Downloads folder. If you see “Windows protected your PC,” click More info and check that the publisher is Isaiah Michael Muzquiz Wood. If the name matches, choose Run anyway. Follow the installer’s instructions and start Pedal Player. You can try every feature for 14 days without creating an account.</p></li>
+    <li><h3>Open one Liberty file</h3><p>Choose Open in Pedal Player and select one file ending in .dcr. You can use the original unencrypted recording without exporting it first. Listen to the opening announcements and compare the date and session with your assignment. If you have several .dcr files, work through them one at a time. Pedal Player doesn’t join Liberty recordings.</p></li>
+    <li><h3>Mark the start of the testimony</h3><p>Move along the timeline to the first question you need to type. Add a marker at the start of the question and enter a short note, such as “Direct examination.” When you need to check the wording later, open Markers and select the time beside that note. For a long hearing, you can do the same when the next witness begins.</p></li>
+    <li><h3>Use your pedal while you type</h3><p>Plug in your USB foot pedal. Infinity and VEC pedals work out of the box. Most other USB transcription pedals work after a one-time setup in Pedal setup. Click in your Word document. With the default controls, hold the middle pedal to play and release it to pause. Hold the left pedal to rewind or the right pedal to move forward. At the end of a session, write down the file name and the last words you typed. Open the next .dcr file separately and listen to the first exchange before continuing your transcript.</p></li>
+   </ol>
+  </div>
+ </section>
+ <section class="wrap faq" id="faq">
+  <div><h2>Frequently asked questions</h2><p class="note">Still have a question? <a href="mailto:pedalplayer.support@gmail.com">Email support</a></p></div>
+  <div>
+   <details><summary>What should I do if the Liberty recording is encrypted?</summary><p>Encrypted Liberty recordings can only be opened in Liberty Court Player. If you have permission to export the recording, use Export there and choose WAV or MP4. In Pedal Player, choose Open and select the exported file. If you don’t have access, ask the court for an authorized copy.</p></details>
+   <details><summary>Can I use the pedal with an exported file?</summary><p>Yes. The pedal works with WAV and MP4 files that Windows can play directly. Those files also work in the free version, along with speed controls, markers and audio cleanup.</p></details>
+   <details><summary>What happens to my .dcr files when the trial ends?</summary><p>You can keep playing recordings you already opened during the trial. You’ll need the full version to open another Liberty .dcr file. If you’re working through several sessions, check which files you have opened before the trial ends.</p></details>
+   <details><summary>Does the court recording leave my PC?</summary><p>No. Pedal Player plays the recording on your computer. There are no uploads, accounts or tracking. If the court has instructions for storing recordings and exported copies, follow those instructions for both files.</p></details>
+  </div>
+ </section>
+</main>
+<footer class="band">
+ <div class="wrap">
+  <div class="row">
+   <a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#brand"/></svg>Pedal Player</a>
+   <a href="https://polar.sh/pedal-player/portal">Manage my license / my PCs</a>
+   <a href="mailto:pedalplayer.support@gmail.com">pedalplayer.support@gmail.com</a>
+  </div>
+  <div style="margin-bottom:2rem"><strong>Guides</strong>
+   <ul style="display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:0;list-style:none;margin-top:.5rem">
+    <li><a href="open-trm-files.html">FTR .trm files</a></li>
+    <li><a href="play-dcr-files.html">Liberty .dcr files</a></li>
+    <li><a href="play-dss-files.html">Olympus DSS files</a></li>
+    <li><a href="foot-pedal-with-word.html">Foot pedals with Word</a></li>
+   </ul>
+  </div>
+  <p>Pedal Player is not affiliated with FTR, Liberty, Olympus, Philips, Infinity, VEC, NCH Software (Express Scribe) or Microsoft. Their names are used only to describe compatibility.</p>
+  <p>© 2026 Isaiah Wood</p>
+ </div>
+</footer>
+</body>
+</html>
